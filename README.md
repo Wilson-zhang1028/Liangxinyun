@@ -38,7 +38,7 @@
 
 ## 🛠 推荐客户端
 
-- Windows：Clash Verge Rev
+- Windows：Clash Verge Rev / V2rayN
 - Android：Clash Meta / Nekobox / FlClash
 - iOS：Shadowrocket / Loon / Stash
 - macOS：Clash Verge Rev / Stash
